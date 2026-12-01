@@ -19,7 +19,7 @@
     "demo:capture": "node docs/capture-demo.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.64.1",
+    "@playwright/test": "1.65.1",
     "@axe-core/playwright": "4.10.2",
     "@types/node": "24.10.0",
     "typescript": "5.9.3"
